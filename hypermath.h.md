@@ -1,4 +1,5 @@
 This file provides differential geometric functions related to the hyperboloid model of hyperbolic space.
+This file is header-only (is this a bad idea?).
 
 ## dist
 
