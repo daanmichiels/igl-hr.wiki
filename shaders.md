@@ -1,0 +1,3 @@
+Provides shader compilation and linking. Also imports external symbols for the shaders that are linked into the program from external files. The names of these symbols are compiler-specific, I believe. To get the correct symbol names, I used *objdump* to inspect the object-file resulting from the shaders, and compensated for name mangling by the compiler when turning shaders.cpp into an object file.
+
+For now, just provides one vertex shader and one fragment shader, and links those into a program.
