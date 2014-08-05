@@ -1,6 +1,3 @@
-hypermath.h
-===========
-
 This file provides differential geometric functions related to the hyperboloid model of hyperbolic space.
 
 ## dist
