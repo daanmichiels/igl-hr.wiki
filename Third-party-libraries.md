@@ -4,7 +4,7 @@ The project incorporates several third-party libraries.
 
 The project uses glew version 1.11.0 and glfw version 3.0.4.
 
-The libraries glfw and glew have their own subdirectory under _thirdparty_, each of which contains the following subdirectories:
+The libraries glfw and glew have their own subdirectory under _/thirdparty_, each of which contains the following subdirectories:
 * _include_;
 * _lib_.
 
@@ -13,5 +13,5 @@ The _lib_ directory should have the prebuilt binary version of the library in it
 
 ## glm
 
-This library is tracked as a submodule of the project. It's a header-only library, so no prebuilt binaries required.
+This library is tracked as a submodule of the project. It's a header-only library, so no prebuilt binaries required. It can be found at _/thirdparty/glm_.
 
