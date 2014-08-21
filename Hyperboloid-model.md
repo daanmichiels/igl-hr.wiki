@@ -8,4 +8,5 @@ By a *translation* of hyperbolic space we mean the map obtained by composing the
 * the inverse of the exponential map at a point;
 * parallel transport along a geodesic;
 * the exponential map at the new point.
+
 The composition of two translations is *not* necessarily a translation.
