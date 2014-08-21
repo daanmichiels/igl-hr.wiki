@@ -2,6 +2,8 @@ The project incorporates several third-party libraries.
 
 ## glfw and glew
 
+The project uses glew version 1.11.0 and glfw version 3.0.4.
+
 The libraries _glfw_ and _glew_ have their own subdirectory under _thirdparty_, each of which contains the following subdirectories:
 * _include_;
 * _lib_ (not tracked by git, so you'll have to make one yourself).
