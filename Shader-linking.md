@@ -1,4 +1,4 @@
-The shader source code is contained in the folder _shaders_. Every shader has its own file, with file extension _.glsl_.
+The shader source code is contained in the folder _/src/shaders_. Every shader has its own file, with file extension _.glsl_.
 
 The shader source code is made into an object file using `ld`. The symbol names are then changed using `objcopy` to be nicer, and they are declared as external symbols in _shaders.cpp_.
 
