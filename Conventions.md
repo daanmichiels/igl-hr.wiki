@@ -1,3 +1,7 @@
+## Code
+
+Indentation is by 4 spaces, except in the Makefile (where tabs are a syntactic necessity).
+
 ## Wiki markup
 
 To stress words or sentences in text on the wiki, use **bold**. Filenames are in _italics_. Command and command line tools are shown in a `monospace font`.
