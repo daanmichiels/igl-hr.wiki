@@ -1,0 +1,1 @@
+The project can be built on Windows with `g++` (part of the GNU Compiler Collection) using `MinGW-w64` and `MSYS`.
