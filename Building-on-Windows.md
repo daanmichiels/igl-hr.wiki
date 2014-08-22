@@ -1,5 +1,8 @@
 The project can be built on Windows with `g++` (part of the GNU Compiler Collection) using MinGW-w64 and MSYS.
 
+> I think this is how I got the project to build on my system (running Windows 8.1).
+> I'm not an expert in these things, so it may not work for your system.
+
 ## Setting up MinGW-w64 and MSYS
 
 When setting up my environment, I referred to [MinGW-w64 for the Uninitiated](http://www.rioki.org/2013/10/16/mingw-w64.html). I downloaded MinGW-w64 from [a SourceForge download page](http://sourceforge.net/projects/mingw-w64/files/mingw-w64/mingw-w64-release/) under "Looking for the latest release?".
