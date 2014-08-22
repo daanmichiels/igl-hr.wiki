@@ -13,12 +13,13 @@ During setup, I selected the following options:
 * exception: sjlj
 * build revision: 0
 
-Install to _C:/mingw64_
+Install to _C:/mingw64_.
 
 I downloaded MSYS from [another SourceForge download page](http://sourceforge.net/projects/mingw-w64/files/External%20binary%20packages%20%28Win64%20hosted%29/MSYS%20%2832-bit%29), filename _MSYS-20111123.zip_. I unzipped this to _C:\msys_. Then I edited _C:\msys\etc\fstab_ to be:
- <br>   c:/mingw64 /mingw
- <br>   c:/Users   /home
- <br>
+```
+c:/mingw64 /mingw
+c:/Users   /home
+```
 Running _C:\msys\msys.bat_ opens a shell, and running `g++ --version` confirms that I have version 4.9.1.
 Running `make --version` tells me I have GNU Make 3.81.
 
