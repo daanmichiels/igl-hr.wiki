@@ -1,4 +1,4 @@
-The organization of objects on the screen is as follows:
+The organization of objects on the screen is as follows (from top to bottom):
 * Scene
 * object
 * mesh
