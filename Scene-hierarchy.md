@@ -34,4 +34,4 @@ _(However, it seems possible that in the future, multiple parents will not be al
 ## mesh
 
 Simple collection of geometry, stored in GPU using a vertex array object (VAO).
-It is essentially just a handle to a VAO, but it has a couple of extra attributes that are needed to be able to draw it with OpenGL (arguments to glDrawArrays). It cannot be transformed.
+It is essentially just a handle to a VAO, but it has a couple of extra attributes that are needed to be able to draw it with OpenGL (arguments to glDrawArrays).
