@@ -1,0 +1,1 @@
+The namespace primitives contains functions that will create meshes with simple geometric shapes.
