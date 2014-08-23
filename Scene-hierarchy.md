@@ -22,7 +22,7 @@ The main unit of organization. An object has
 * a list of children.
 
 The transformation of an object will propagate to its children during rendering.
-For example, if you have an object A representing a human head and an object B representing a pair of glasses, one would make B a child of A (after positioning correctly using B's transformation). Whenever the head moves, the glasses will move with it.
+For example, if you have an object A representing a human head and an object B representing a pair of glasses, you would make B a child of A (after positioning correctly using B's transformation). Whenever the head moves, the glasses will move with it.
 
 A child object **should not** be added to a scene directly. Instead, add its parent (or the parent of that parent).
 
