@@ -7,6 +7,6 @@ The isometries of hyperbolic space all extend to linear transformations of Eucli
 By a **translation** of hyperbolic space we mean the map obtained by composing the following three maps:
 * the inverse of the exponential map at a point;
 * parallel transport along a geodesic;
-* the exponential map at the new point.
+* the exponential map at the new point. (the r we use is equivalent to the rapidity in http://en.wikipedia.org/wiki/Lorentz_transformation#Hyperbolic_rotation_of_coordinates)
 
 The composition of two translations is **not** necessarily a translation.
