@@ -23,6 +23,8 @@ c:/Users   /home
 Running _C:\msys\msys.bat_ opens a shell, and running `g++ --version` confirms that I have version 4.9.1.
 Running `make --version` tells me I have GNU Make 3.81.
 
+You'll also have to make sure that the command `python` successfully calls some version of python.
+
 ## Getting the third-party libraries
 
 The project requires glew, glfw and glm. The file structure for third-party libraries is explained under [[Third-party libraries|Third party libraries]].
