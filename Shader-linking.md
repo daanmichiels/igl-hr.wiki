@@ -1,5 +1,3 @@
 The shader source code is contained in the folder _/src/shaders_. Every shader has its own file, with file extension _.glsl_.
 
-The shader source code is made into an object file using `ld`. The symbol names are then changed using `objcopy` to be nicer, and they are declared as external symbols in _shaders.cpp_.
-
-Note that name mangling must be taken into account when declaring these external symbols in _shaders.cpp_. One can use `objdump` to list the symbol names in a given object file.
+During the make process a python script _shaderwriter.py_ is run which creates c++ header files in _src/shaders_. Each header file defines a string which is the contents of a _.glsl_ file, with special characters escaped. These headers are then included in _shaders.cpp_, giving it access to the shader code. Once compilation is complete the header files are deleted from _src/shaders_, as the strings are contained within the executable object file, and so they are no longer needed
