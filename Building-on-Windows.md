@@ -1,3 +1,11 @@
+___
+___
+
+> **The information below is outdated. The project is now built on Windows using the Microsoft Visual C++ compiler instead of Mingw-w64. Please wait for this page to be updated.**
+
+___
+___
+
 The project can be built on Windows with `g++` (part of the GNU Compiler Collection) using MinGW-w64 and MSYS.
 
 > I think this is how I got the project to build on my system (running Windows 8.1).
