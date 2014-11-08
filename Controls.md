@@ -14,3 +14,4 @@ Toggle Grid | G
 Increase Movement Speed | =
 Decrease Movement Speed | -
 Reset to initial position | ` (grave accent, commonly found in the upper left corner on US keyboards)
+Plant a flag    | Spacebar
