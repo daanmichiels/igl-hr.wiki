@@ -24,6 +24,13 @@ Extract the zip somewhere, and navigate into this folder. Run the following as r
 
 Once it's done, copy the include and lib folders to _/thirdparty/glfw/_
 
+**glm**
+Download the source or glm from [http://sourceforge.net/projects/ogl-math/files/](http://sourceforge.net/projects/ogl-math/files/)
+Extract the zip somewhere, navigateinto this folder. Run the following:
+`cmake . && make`
+
+Once it's done, copy the glm folder to _/thirdparty/glm/_
+
 **Oculus Libraries**
 Download the oculus sdk source from [https://developer.oculus.com/downloads/](https://developer.oculus.com/downloads/)
 Extract the zip somewhere, and navigate into this folder. Run the following:
