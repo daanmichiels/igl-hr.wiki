@@ -1,3 +1,6 @@
+The first step is to ensure that you have the latest version of your graphics driver. You can check which version of OpenGL is supported on your system by running the following:
+>glxinfo | grep "OpenGL"
+
 ##Installing Dependencies
 
 Open a terminal as root and run the following:
