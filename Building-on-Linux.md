@@ -1,3 +1,11 @@
+___
+___
+
+> **The information below is outdated, and you won't be able to build on Linux until the new semester is up and running.**
+
+___
+___
+
 The first step is to ensure that you have the latest version of your graphics driver. You can check which version of OpenGL is supported on your system by running the following:
 `glxinfo | grep "OpenGL"`
 
