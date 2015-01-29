@@ -1,6 +1,20 @@
 ## Code
 
 Indentation is by 4 spaces, except in the Makefile (where tabs are a syntactic necessity).
+Brackets look like this:
+
+    if(condition) {
+        <instructions>
+    }
+
+and not like this:
+
+    if (condition)
+    {
+        <instructions>
+    }
+
+(This is not correct everywhere yet.)
 
 ## Wiki markup
 
