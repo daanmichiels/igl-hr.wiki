@@ -1,3 +1,7 @@
+## Filenames
+
+Filenames are all lowercase. There are no spaces. The separating character is a dash (-), not an underscore (_). The only exceptions to this rule are filenames chosen by the developers of third-party libraries, and some files with traditionally uppercase letters in their names (Makefile for example).
+
 ## Code
 
 Indentation is by 4 spaces, except in the Makefile (where tabs are a syntactic necessity).
