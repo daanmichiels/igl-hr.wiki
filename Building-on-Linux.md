@@ -4,7 +4,7 @@ The first step is to ensure that you have the latest version of your graphics dr
 ##Installing Dependencies
 
 Open a terminal as root and run the following:
-`apt-get install clang++ libx11-dev libgl1-mesa-dev cmake libglew-dbg libglew-dev libglfw-dev libglfw2 libxrandr-dev libxi-dev doxygen libxinerama-dev`
+`apt-get install clang-3.6 libx11-dev libgl1-mesa-dev cmake libglew-dbg libglew-dev libglfw-dev libglfw2 libxrandr-dev libxi-dev doxygen libxinerama-dev`
 
 
 ##Compiling and Installing Thirdparty Libraries
